@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order | Sweet Crumb Bakery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="logo">Sweet Crumb</a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="order.html" class="active">Order</a>
+    </nav>
+  </header>
+
+  <main class="order-page">
+    <section class="order-card">
+      <span class="butter-pill">Fresh Pickup</span>
+      <h1>Place Your Order</h1>
+      <p>Choose an item, quantity, and pickup time.</p>
+
+      <form id="orderForm" class="order-form">
+        <label for="itemSelect">Item</label>
+        <select id="itemSelect" name="item">
+          <option value="Butter Croissant" data-price="3.50">Butter Croissant ($3.50)</option>
+          <option value="Cinnamon Roll" data-price="4.25">Cinnamon Roll ($4.25)</option>
+          <option value="Artisan Baguette" data-price="3.00">Artisan Baguette ($3.00)</option>
+          <option value="Chocolate Cake" data-price="24.00">Chocolate Cake ($24.00)</option>
+          <option value="Classic Cheesecake" data-price="22.00">Classic Cheesecake ($22.00)</option>
+          <option value="Red Velvet Cake" data-price="25.00">Red Velvet Cake ($25.00)</option>
+          <option value="Vanilla Cupcake" data-price="4.00">Vanilla Cupcake ($4.00)</option>
+          <option value="Choco Chip Cookies" data-price="2.75">Choco Chip Cookies ($2.75)</option>
+          <option value="Glazed Donuts" data-price="3.25">Glazed Donuts ($3.25)</option>
+        </select>
+
+        <div class="form-row">
+          <div>
+            <label for="qtyInput">Quantity</label>
+            <input type="number" id="qtyInput" name="qty" min="1" max="30" value="1" required>
+          </div>
+          <div>
+            <label for="pickupTime">Pickup Round</label>
+            <select id="pickupTime" name="pickup">
+              <option value="Morning (8:00 AM)">Morning (8:00 AM)</option>
+              <option value="Midday (12:30 PM)">Midday (12:30 PM)</option>
+              <option value="Evening (5:00 PM)">Evening (5:00 PM)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div>
+            <label for="customerName">Your Name</label>
+            <input type="text" id="customerName" name="name" placeholder="enter your name" required>
+          </div>
+          <div>
+            <label for="customerEmail">Email Address</label>
+            <input type="email" id="customerEmail" name="email" placeholder="name@example.com" required>
+          </div>
+        </div>
+
+        <label for="orderNotes">Notes / Allergies</label>
+        <textarea id="orderNotes" name="notes" rows="3" placeholder="Less sweet, gift ribbon, nut allergy..."></textarea>
+
+        <div class="order-total">
+          <span>Estimated Total</span>
+          <strong id="orderTotal">$3.50</strong>
+        </div>
+
+        <button type="submit" class="btn order-submit">Confirm Order</button>
+        <p id="orderStatus" class="order-status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <aside class="order-side">
+      <img src="images/order-side.jpg" alt="Freshly packed pastries and bakery box">
+      <div class="order-side-caption">
+        <h2>Baked to Order</h2>
+        <p>Packed warm and ready at your selected pickup time.</p>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Sweet Crumb Bakery. All rights reserved.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

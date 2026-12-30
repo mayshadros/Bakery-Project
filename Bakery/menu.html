@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | Sweet Crumb Bakery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="logo">Sweet Crumb</a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="order.html">Order</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="menu-header">
+      <h1>Our Fresh Menu</h1>
+      <p>Freshly baked pastries, cakes, cupcakes, and treats made daily.</p>
+
+      <div class="filter-bar">
+        <button type="button" class="filter-btn active" data-category="all">All</button>
+        <button type="button" class="filter-btn" data-category="pastries">Pastries</button>
+        <button type="button" class="filter-btn" data-category="cakes">Cakes</button>
+        <button type="button" class="filter-btn" data-category="cupcakes">Cupcakes</button>
+        <button type="button" class="filter-btn" data-category="treats">Cookies &amp; Donuts</button>
+      </div>
+
+      <div class="menu-meta">
+        <span>Fresh rounds: 7:00 AM &amp; 11:30 AM</span>
+        <span>•</span>
+        <span>Custom pre-orders available</span>
+      </div>
+    </section>
+
+    <section class="menu-section">
+      <div class="cards-grid">
+        <article class="card menu-item" data-category="pastries">
+          <img src="images/croissant.jpg" alt="Butter Croissant">
+          <div class="card-body">
+            <div class="card-top">
+              <h3>Butter Croissant</h3>
+              <span class="price">$3.50</span>
+            </div>
+            <p>Flaky, golden layers baked fresh every morning.</p>
+            <a href="order.html" class="btn-sm">Order Item</a>
+          </div>
+        </article>
+
+        <article class="card menu-item" data-category="pastries">
+          <img src="images/cinnamon-roll.jpg" alt="Cinnamon Roll">
+          <div class="card-body">
+            <div class="card-top">
+              <h3>Cinnamon Roll</h3>
+              <span class="price">$4.25</span>
+            </div>
+            <p>Soft swirled dough with warm cinnamon and vanilla glaze.</p>
+            <a href="order.html" class="btn-sm">Order Item</a>
+          </div>
+        </article>
+
+        <article class="card menu-item" data-category="pastries">
+          <img src="images/baguette.jpg" alt="Artisan Baguette">
+          <div class="card-body">
+            <div class="card-top">
+              <h3>Artisan Baguette</h3>
+              <span class="price">$3.00</span>
+            </div>
+            <p>Crisp golden crust with an airy, tender crumb.</p>
+            <a href="order.html" class="btn-sm">Order Item</a>
+          </div>
+        </article>
+
+        <article class="card menu-item" data-category="cakes">
+          <img src="images/chocolate-cake.jpg" alt="Chocolate Cake">
+          <div class="card-body">
+            <div class="card-top">
+              <h3>Chocolate Cake</h3>
+              <span class="price">$24.00</span>
+            </div>
+            <p>Rich cocoa sponge topped with silky cream.</p>
+            <a href="order.html" class="btn-sm">Order Item</a>
+          </div>
+        </article>
+
+        <article class="card menu-item" data-category="cakes">
+          <img src="images/cheesecake.jpg" alt="Classic Cheesecake">
+          <div class="card-body">
+            <div class="card-top">
+              <h3>Classic Cheesecake</h3>
+              <span class="price">$22.00</span>
+            </div>
+            <p>Creamy baked filling over a buttery biscuit crust.</p>
+            <a href="order.html" class="btn-sm">Order Item</a>
+          </div>
+        </article>
+
+        <article class="card menu-item" data-category="cakes">
+          <img src="images/red-velvet.jpg" alt="Red Velvet Cake">
+          <div class="card-body">
+            <div class="card-top">
+              <h3>Red Velvet Cake</h3>
+              <span class="price">$25.00</span>
+            </div>
+            <p>Velvety cocoa layers finished with smooth cream cheese frosting.</p>
+            <a href="order.html" class="btn-sm">Order Item</a>
+          </div>
+        </article>
+
+        <article class="card menu-item" data-category="cupcakes">
+          <img src="images/cupcake.jpg" alt="Vanilla Cupcake">
+          <div class="card-body">
+            <div class="card-top">
+              <h3>Vanilla Cupcake</h3>
+              <span class="price">$4.00</span>
+            </div>
+            <p>Soft cupcakes finished with sweet vanilla frosting.</p>
+            <a href="order.html" class="btn-sm">Order Item</a>
+          </div>
+        </article>
+
+        <article class="card menu-item" data-category="treats">
+          <img src="images/cookies.jpg" alt="Choco Chip Cookies">
+          <div class="card-body">
+            <div class="card-top">
+              <h3>Choco Chip Cookies</h3>
+              <span class="price">$2.75</span>
+            </div>
+            <p>Chewy centers, crisp edges, and generous chocolate chunks.</p>
+            <a href="order.html" class="btn-sm">Order Item</a>
+          </div>
+        </article>
+
+        <article class="card menu-item" data-category="treats">
+          <img src="images/donuts.jpg" alt="Glazed Donuts">
+          <div class="card-body">
+            <div class="card-top">
+              <h3>Glazed Donuts</h3>
+              <span class="price">$3.25</span>
+            </div>
+            <p>Light, fluffy rings coated in a sweet shiny glaze.</p>
+            <a href="order.html" class="btn-sm">Order Item</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="menu-notes">
+      <article class="note-card">
+        <h2>Baker&apos;s Pairing Notes</h2>
+        <p>Pair pastries with espresso or latte, and chill whole cakes for 20 minutes before serving.</p>
+      </article>
+
+      <article class="note-card">
+        <h2>Allergen Info</h2>
+        <p>Items may contain wheat, dairy, eggs, or nuts. Mention dietary notes on the order page.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Sweet Crumb Bakery. All rights reserved.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
